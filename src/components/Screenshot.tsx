@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import type { ImageAsset } from '../content/types'
+import { assetUrl } from '../assetUrl'
 
 interface Props {
   image: ImageAsset
@@ -40,7 +41,7 @@ export function Screenshot({ image, context, index, total }: Props) {
         aria-label={`Enlarge ${alt}`}
       >
         <img
-          src={image.src}
+          src={assetUrl(image.src)}
           alt={alt}
           width={image.width}
           height={image.height}
@@ -82,7 +83,7 @@ export function Screenshot({ image, context, index, total }: Props) {
           </div>
           <div className="scroll-slim flex-1 overflow-auto" onClick={(e) => e.stopPropagation()}>
             <img
-              src={image.src}
+              src={assetUrl(image.src)}
               alt={alt}
               width={image.width}
               height={image.height}

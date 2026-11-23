@@ -1,4 +1,5 @@
 import { student } from '../content/student'
+import { assetUrl } from '../assetUrl'
 
 export function StudentCard() {
   return (
@@ -8,7 +9,7 @@ export function StudentCard() {
     >
       <div className="flex items-start gap-5">
         <img
-          src="/images/photo.jpg"
+          src={assetUrl('/images/photo.jpg')}
           alt={`Photo of ${student.name}`}
           width={96}
           height={120}
